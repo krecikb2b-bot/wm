@@ -39,7 +39,7 @@ Dla każdej usługi: **oferujemy samodzielnie / przez podwykonawcę / nie oferuj
 |---|---|---|---|
 | C1 | Uprawnienia i certyfikaty (np. arborysta, uprawnienia na pilarki, operatora maszyn, UDT) | P2 | |
 | C2 | Posiadany sprzęt (typy, marki, liczba) — czy chce go pokazywać? | P2 | Iveco Daily ×2, Renault Lander 410 z Palfinger PK50000, rębak Vermeer bc200 |
-| C3 | Ubezpieczenie OC działalności — czy jest i czy wspominać? | P3 | Nie wspominać na stronie |
+| C3 | Ubezpieczenie OC działalności — czy jest i czy wspominać? | P3 | Tak, ale nie wspominać na stronie |
 | C4 | Realizacje: lista z miejscem, rokiem, zakresem i zgodą na publikację | P1 | 6 realizacji do pokazania; zakres prac do ustalenia |
 | C5 | Prawdziwe zdjęcia/filmy z realizacji (także surowe z telefonu) | P1 | Wyśle inne zdjęcia (nie z Instagrama) |
 | C6 | Opinie klientów (np. z Google) — z zgodą na cytowanie | P3 | |

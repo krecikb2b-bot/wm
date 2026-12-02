@@ -47,7 +47,7 @@ Odczytano 2026-12-02 z Formularzy Google. Jest **1 odpowiedź**. Ankieta nie zbi
 - Klienci: osoby prywatne, firmy, gminy i instytucje
 - Sprzęt: 2 × Iveco Daily, „Renault Lander 410 z Palfinger PK50000”, rębak „Vermeer bc200” (zapis z ankiety)
 - Uprawnienia: brak odpowiedzi
-- OC: nie wspominać na stronie
+- OC: „Tak, ale nie pisz o tym” (nie wspominać na stronie)
 
 ## Realizacje
 

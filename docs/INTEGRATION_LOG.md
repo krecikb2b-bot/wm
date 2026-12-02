@@ -149,4 +149,4 @@ Pliki: `assets-src/_tools/build_act01_notebook.py` (flagi `--kaggle`, `--keyfram
 **Wnioski:** darmowa ścieżka Wan 2.2 5B na Kaggle **działa** i daje jakość nadającą się na tło aktu leśnego. Budżet: ~20 min GPU na 1,4 s 16:9 → przy 6 h/tydz. realnie kilka klipów tygodniowo; 9:16 i dłuższe ujęcia (97 kl.) jeszcze nie testowane. Zasada na przyszłość: przed każdym pushem kontrola, że żaden poprzedni przebieg nie działa (`kernels status`), a kernel ma twardy limit czasu.
 
 ## 2026-12-02 · AGENT 01 · D-030: ankieta wskazuje markę REDMAR
-Ankieta (`docs/ANKIETA_WYNIKI.md`) wskazuje REDMAR Marcin Myśliwiec, a dokumenty i strona używają „Wojtek Myśliwiec”. Kodu i treści strony jeszcze nie zmieniono: czekają na potwierdzenie. Odpowiedzi o OC celowo nie zapisano.
+Ankieta (`docs/ANKIETA_WYNIKI.md`) wskazuje REDMAR Marcin Myśliwiec, a dokumenty i strona używają „Wojtek Myśliwiec”. Kodu i treści strony jeszcze nie zmieniono: czekają na potwierdzenie. Odpowiedź o OC: jest, ale nie wspominać o niej na stronie.
