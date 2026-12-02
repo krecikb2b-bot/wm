@@ -4,6 +4,8 @@ Stan na 2026-12-02. Wszystko pochodzi z publicznych stron. Wojtek jeszcze tego *
 
 Zasada: na stronie zostają placeholdery `[DO POTWIERDZENIA: …]`, dopóki Wojtek nie odpowie na pytania z końca raportu.
 
+> Aktualizacja: według ankiety strona ma być dla REDMAR. Zobacz [ANKIETA_WYNIKI.md](ANKIETA_WYNIKI.md).
+
 ## 1. Najważniejsze: są dwie firmy
 
 Obie mają ten sam adres: ul. Klonowa 7, 43-176 Gostyń (gmina Wyry, powiat mikołowski).

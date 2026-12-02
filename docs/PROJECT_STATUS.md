@@ -71,6 +71,10 @@ Ostatnia aktualizacja: 2026-12-01 (wieczór, laptop)
 **Research firmy (2026-12-02)**
 - [x] Raport z sieci: `docs/RESEARCH_WOJCIECH_MYSLIWIEC.md`. Dane czekają na potwierdzenie Wojtka; przetargi są zapisane na firmę Marcina Myśliwca.
 
+**Ankieta (2026-12-02)**
+- [x] 1 odpowiedź: `docs/ANKIETA_WYNIKI.md`. Strona ma być dla **REDMAR (Marcin Myśliwiec)**.
+- [ ] Zmienić markę i treści strony po potwierdzeniu, czy zostaje „Wojtek Myśliwiec”.
+
 ## Następne kroki
 1. E4.4: ręczne testy — iPhone Safari (3× całość, pasek adresu, Web Inspector), Android, reduced-motion w systemie, dławienie 4G; raport w `docs/PERFORMANCE_PLAN.md`
 2. Uwaga: L2 blisko limitów budżetu (mobile 59,8/60) — przy prawdziwych klatkach rozważyć mniejsze okno
