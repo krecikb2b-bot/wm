@@ -3,6 +3,8 @@
 Status: otwarte · Ostatnia aktualizacja: 2026-12-01
 Zasada: niczego z tej listy nie wymyślamy. Do czasu odpowiedzi na stronie stoją czytelne placeholdery `[DO POTWIERDZENIA: …]`.
 
+> **Ustalenia z sieci (niepotwierdzone przez Wojtka):** [RESEARCH_WOJCIECH_MYSLIWIEC.md](RESEARCH_WOJCIECH_MYSLIWIEC.md). Dotyczy A1, A2, A5, B, C2, C4, C7, C8, D5.
+
 Priorytet: **P1** blokuje treść lub architekturę strony · **P2** potrzebne przed publikacją · **P3** wzmacnia stronę, ale nie blokuje.
 
 ## A. Firma i dane prawne
