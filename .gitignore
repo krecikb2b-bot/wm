@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.vite/
+*.log
+.DS_Store
+Thumbs.db
+
+# Dane logowania i konfiguracja serwera: nigdy w repozytorium
+deploy/.env.deploy
+deploy/.env*
+!deploy/.env.deploy.example
+deploy/kontakt.config.php
+.env
+.env.*

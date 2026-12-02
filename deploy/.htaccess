@@ -1,0 +1,116 @@
+# .htaccess dla strony Łukasza Pawlika (Vite, statyczny dist/ + kontakt.php).
+# Wysyłany automatycznie przez `npm run deploy` do katalogu domeny.
+# Każdy blok jest w <IfModule>, więc brak modułu na serwerze nie wywoła błędu 500.
+
+Options -Indexes
+DirectoryIndex index.html index.php
+AddDefaultCharset UTF-8
+
+# --- HTTPS i jedna wersja adresu --------------------------------------------
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # Nie przekierowuj weryfikacji Let's Encrypt
+  RewriteCond %{REQUEST_URI} !^/\.well-known/
+
+  # Wymuś HTTPS (także za proxy/CDN, które ustawia X-Forwarded-Proto)
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !=https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # Wersja bez www. Żeby było odwrotnie, zamień te dwie linie na wariant z www.
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteRule ^ https://%1%{REQUEST_URI} [L,R=301]
+
+  # Pliki wewnętrzne: nie są dostępne z przeglądarki
+  RewriteRule ^(\.deploy-manifest\.json|kontakt\.config\.php|\.user\.ini)$ - [F,L]
+</IfModule>
+
+<FilesMatch "^(\.deploy-manifest\.json|kontakt\.config\.php|\.user\.ini|\.env.*|.*\.(md|log|bak|sql))$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+# --- Typy plików ------------------------------------------------------------
+<IfModule mod_mime.c>
+  AddType text/javascript         .js .mjs
+  AddType application/json        .json
+  AddType image/webp              .webp
+  AddType image/avif              .avif
+  AddType image/svg+xml           .svg
+  AddType model/gltf-binary       .glb
+  AddType model/gltf+json         .gltf
+  AddType application/wasm        .wasm
+  AddType font/woff2              .woff2
+  AddType application/manifest+json .webmanifest
+</IfModule>
+
+# --- Kompresja: brotli, jeśli jest; inaczej gzip ----------------------------
+<IfModule mod_brotli.c>
+  AddOutputFilterByType BROTLI_COMPRESS text/html text/plain text/css text/javascript application/javascript application/json image/svg+xml model/gltf+json application/wasm application/manifest+json
+</IfModule>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json image/svg+xml model/gltf+json application/wasm application/manifest+json
+</IfModule>
+
+# --- Cache ------------------------------------------------------------------
+<IfModule mod_headers.c>
+  # Domyślnie: krótko i z rewalidacją
+  Header set Cache-Control "public, max-age=3600"
+
+  # Pliki z hashem w nazwie (Vite: assets/nazwa-AbC123xy.js) — rok, niezmienne
+  <FilesMatch "-[A-Za-z0-9_-]{8}\.(js|mjs|css|woff2?|webp|avif|png|jpe?g|svg|glb|gltf|bin|wasm|ktx2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+
+  # HTML i PHP: zawsze świeże, żeby nowa wersja strony była widoczna od razu
+  <FilesMatch "\.(html|php)$">
+    Header set Cache-Control "no-cache, no-store, must-revalidate"
+    Header set Pragma "no-cache"
+    Header set Expires "0"
+  </FilesMatch>
+
+  # --- Nagłówki bezpieczeństwa ----------------------------------------------
+  # HSTS: przeglądarki biorą go pod uwagę tylko po HTTPS. Ustaw dopiero, gdy SSL działa.
+  Header always set Strict-Transport-Security "max-age=31536000"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=(), payment=(), usb=(), interest-cohort=()"
+  Header always set Cross-Origin-Opener-Policy "same-origin"
+  # CSP: Google Fonts (Figtree), własne skrypty, WebGL (blob: dla workerów Three.js/Draco),
+  # formularz do kontakt.php, linki tel:/wa.me/m.me to nawigacja, nie fetch.
+  Header always set Content-Security-Policy "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob:; connect-src 'self'; worker-src 'self' blob:; form-action 'self'; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+  Header unset X-Powered-By
+</IfModule>
+
+# Zapas, gdy mod_headers nie działa: wygaszanie po typie
+<IfModule !mod_headers.c>
+  <IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresDefault "access plus 1 hour"
+    ExpiresByType text/html "access plus 0 seconds"
+    ExpiresByType text/javascript "access plus 1 year"
+    ExpiresByType text/css "access plus 1 year"
+    ExpiresByType image/webp "access plus 1 year"
+    ExpiresByType font/woff2 "access plus 1 year"
+  </IfModule>
+</IfModule>
+
+# --- Strony błędów ----------------------------------------------------------
+ErrorDocument 404 /index.html
+
+# --- PHP (formularz ze zdjęciami: do 3 plików, łącznie 8 MB) ----------------
+# Na home.pl ustawienia PHP zmienia się zwykle w panelu lub w .user.ini;
+# te linie działają tylko przy mod_php i są ignorowane w innym trybie.
+<IfModule mod_php.c>
+  php_value upload_max_filesize 10M
+  php_value post_max_size 12M
+  php_value max_file_uploads 5
+  php_flag display_errors Off
+</IfModule>

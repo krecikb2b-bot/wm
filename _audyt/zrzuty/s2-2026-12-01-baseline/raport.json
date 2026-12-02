@@ -1,0 +1,23 @@
+[
+  {
+    "size": "1440x900",
+    "state": "3d",
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A721) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "metrics": "{\"state\":\"has-3d lenis\",\"sh\":11481}",
+    "log": []
+  },
+  {
+    "size": "1024x768",
+    "state": "3d",
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A721) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "metrics": "{\"state\":\"has-3d lenis\",\"sh\":10538}",
+    "log": []
+  },
+  {
+    "size": "390x844",
+    "state": "3d",
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A721) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "metrics": "{\"state\":\"has-3d lenis\",\"sh\":13166}",
+    "log": []
+  }
+]

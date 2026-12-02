@@ -1,0 +1,29 @@
+[
+  {
+    "size": "1440x900",
+    "state": "3d",
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A721) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "metrics": "{\"state\":\"has-3d lenis\",\"sh\":13337}",
+    "log": [
+      "[warning] THREE.WebGLProgram: Program Info Log: (85,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value\n(85,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value"
+    ]
+  },
+  {
+    "size": "1024x768",
+    "state": "3d",
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A721) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "metrics": "{\"state\":\"has-3d lenis\",\"sh\":11774}",
+    "log": [
+      "[warning] THREE.WebGLProgram: Program Info Log: (85,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value\n(85,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value"
+    ]
+  },
+  {
+    "size": "390x844",
+    "state": "3d",
+    "renderer": "",
+    "metrics": "{\"state\":\"bar-off has-3d lenis\",\"sh\":16552}",
+    "log": [
+      "[warning] THREE.WebGLProgram: Program Info Log: (85,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value\n(85,12-86): warning X3595: gradient instruction used in a loop with varying iteration; partial derivatives may have undefined value"
+    ]
+  }
+]

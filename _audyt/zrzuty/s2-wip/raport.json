@@ -1,0 +1,16 @@
+[
+  {
+    "size": "1440x900",
+    "state": "3d",
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A721) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "metrics": "{\"state\":\"has-3d lenis\",\"sh\":13337}",
+    "log": []
+  },
+  {
+    "size": "390x844",
+    "state": "3d",
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A721) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "metrics": "{\"state\":\"lenis has-3d\",\"sh\":16552}",
+    "log": []
+  }
+]

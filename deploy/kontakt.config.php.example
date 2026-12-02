@@ -1,0 +1,28 @@
+<?php
+// Konfiguracja formularza kontaktowego (kontakt.php).
+// Skopiuj jako deploy/kontakt.config.php i uzupełnij. `npm run deploy` wyśle go
+// obok kontakt.php. .htaccess blokuje do niego dostęp z przeglądarki, a --prune
+// nigdy go nie usuwa. Nie trafia do repozytorium (.gitignore).
+
+return [
+    // Skrzynka, na którą przychodzą zgłoszenia z formularza
+    'to' => 'kontakt@pawlikremonty.pl',
+
+    // Nadawca maila. Musi być w domenie hostingu, inaczej poczta odrzuci go jako spam (SPF).
+    'from' => 'formularz@pawlikremonty.pl',
+    'from_name' => 'Strona pawlikremonty.pl',
+
+    // Początek tematu wiadomości
+    'subject_prefix' => '[Strona] ',
+
+    // Limity załączników (zgodnie z briefem: 1–3 zdjęcia, łącznie maks. 8 MB)
+    'max_files' => 3,
+    'max_total_bytes' => 8 * 1024 * 1024,
+    'allowed_ext' => ['jpg', 'jpeg', 'png', 'heic', 'heif'],
+
+    // Opcjonalne: numer pokazywany w komunikacie, gdy wysyłka się nie uda
+    'telefon' => '+48 600 000 000', // ZAMIEŃ na prawdziwy numer
+
+    // Opcjonalne: dodaje sendmail -f <from> (adres zwrotny koperty, lepsze SPF/doręczalność)
+    'envelope_from' => true,
+];
