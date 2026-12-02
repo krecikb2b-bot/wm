@@ -1,0 +1,24 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.env*
+!.env.example
+npm-debug.log*
+.DS_Store
+Thumbs.db
+# assets-src: wersjonujemy opisy i narzędzia, nie ciężkie wyniki testów
+/assets-src/_tools/kaggle_act01/run*/
+/assets-src/_tools/kaggle_act01/run*.log
+/assets-src/_tools/kaggle_act01/kf_dataset/
+/assets-src/_tools/kaggle_act01/kernel-metadata.json
+/assets-src/**/masters/
+/assets-src/**/*.mp4
+/assets-src/**/*.pt
+/assets-src/**/*.zip
+.claude/settings.local.json
+/test-results/
+/.lighthouse/
+/assets-src/**/keyframes/
+/assets-src/**/preview/

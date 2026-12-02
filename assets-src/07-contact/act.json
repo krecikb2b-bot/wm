@@ -1,0 +1,9 @@
+{
+  "fallbackColor": "#161B22",
+  "isAI": true,
+  "focal": {
+    "desktop": { "x": 0.68, "y": 0.55 },
+    "mobile": { "x": 0.50, "y": 0.62 }
+  },
+  "note": "DRAFT E5.1 (AGENT 02). N=1 (MVP), option 20. Poster = frame 0000."
+}

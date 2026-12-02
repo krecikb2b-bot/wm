@@ -1,0 +1,11 @@
+# date_utc: 2026-12-01T21:38:16Z
+# tool: diffusers WanPipeline (Kaggle)
+# model: Wan-AI/Wan2.2-TI2V-5B-Diffusers
+# params: {"width": 1280, "height": 704, "num_frames": 1, "steps": 30, "guidance_scale": 5.0, "seed": 48213, "dtype": "fp16 transformer, bf16 text encoder, fp32 VAE"}
+# refs: brak (test)
+
+PROMPT:
+Inside a dense mixed lowland forest before sunrise. Tall straight trunks of Scots pine and European beech form a calm vertical rhythm. Thick ground mist up to knee height drifts slowly. Sunbeams enter from the upper left between the crowns and land on the moss-covered forest floor. Deep, quiet atmosphere. Empty forest: no people, no animals, no paths, no signs. Eye-level camera at 1.6 m, 35 mm lens, level horizon. The left half of the frame is dark trunks and soft mist with low contrast (empty, calm space). The brightest sunbeam lands right of center, around 60-70% of the frame width. Pre-dawn, sun 0-3 degrees above the horizon behind the forest on the left; cool blue-green ambient (~4500K), cyan shadows, low contrast, thick ground mist; the only warm accent is a sunbeam (~3200K). Photorealistic cinematic live-action still, full-frame digital cinema camera, spherical prime lens, natural fine film grain, soft highlight roll-off. Polish lowland forest in late spring, fresh full foliage. Muted natural palette, calm mood. Sunlight comes from the left side of the frame. No text, no logos.
+
+NEGATIVE:
+text, letters, numbers, captions, watermark, logo, brand name, decals, stickers, signage, license plates, recognizable face, visible face, portrait, eye contact with camera, extra fingers, deformed hands, fused gloves, missing protective equipment, people near operating machinery, cartoon, illustration, 3D render look, CGI, plastic textures, oversaturated colors, HDR halos, lens flare streaks, fisheye distortion, dutch angle, snow, autumn foliage, palm trees, mountains, tropical plants, American-style trucks, power lines across the frame, orange-and-white chainsaw, yellow-and-black machine livery

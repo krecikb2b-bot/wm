@@ -1,0 +1,201 @@
+@import "tailwindcss";
+
+/* Palette tokens — CREATIVE_DIRECTION §2 */
+@theme {
+  --color-forest-950: #0b110d;
+  --color-forest-900: #121a15;
+  --color-forest-800: #1c2820;
+  --color-moss-600: #4e5b3a;
+  --color-olive-400: #8a8f5c;
+  --color-stone-300: #bdb5a6;
+  --color-bone-100: #ece8df;
+  --color-ember-500: #c8873a;
+
+  --font-sans:
+    ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  /* Display: serif editorial (CREATIVE_DIRECTION §3). Fraunces po decyzji o fontach — na razie systemowe. */
+  --font-display:
+    "Fraunces", "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --ease-ui: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+html {
+  background: var(--color-forest-950);
+  color: var(--color-bone-100);
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+body {
+  min-height: 100svh;
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-ember-500);
+  outline-offset: 3px;
+}
+
+[id] {
+  scroll-margin-top: 4rem;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -100px;
+  z-index: 100;
+  background: var(--color-ember-500);
+  color: var(--color-forest-950);
+  padding: 0.5rem 1rem;
+}
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Typografia — skala fluid (CREATIVE_DIRECTION §3) */
+@utility text-hero {
+  font-size: clamp(2.75rem, 1.6rem + 5.2vw, 7rem);
+  line-height: 0.95;
+  letter-spacing: -0.02em;
+}
+@utility text-act {
+  font-size: clamp(2.125rem, 1.4rem + 3.2vw, 4.5rem);
+  line-height: 1;
+  letter-spacing: -0.015em;
+}
+@utility text-h3 {
+  font-size: clamp(1.375rem, 1.15rem + 0.8vw, 2rem);
+  line-height: 1.15;
+}
+@utility text-body {
+  font-size: clamp(1rem, 0.95rem + 0.2vw, 1.1875rem);
+  line-height: 1.55;
+}
+@utility label {
+  font-size: clamp(0.6875rem, 0.66rem + 0.1vw, 0.8125rem);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  line-height: 1.4;
+}
+
+/* Przyciski — prostokąt 2 px, bez cieni (CREATIVE_DIRECTION §5); obszar dotyku ≥ 44 px */
+@utility btn-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  padding: 0.625rem 1.25rem;
+  border-radius: 2px;
+  background: var(--color-ember-500);
+  color: var(--color-forest-950);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  transition: filter 300ms var(--ease-ui);
+  &:hover {
+    filter: brightness(1.08);
+  }
+}
+@utility btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  min-width: 2.75rem;
+  padding: 0.625rem 1rem;
+  border-radius: 2px;
+  border: 1px solid color-mix(in srgb, var(--color-bone-100) 40%, transparent);
+  color: var(--color-bone-100);
+  font-size: 0.9375rem;
+  transition: background-color 300ms var(--ease-ui);
+  &:hover {
+    background: color-mix(in srgb, var(--color-bone-100) 8%, transparent);
+  }
+}
+
+/* Link: podkreślenie rysujące się od lewej */
+@utility link-draw {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  padding-bottom: 2px;
+  transition: background-size 500ms var(--ease-ui);
+  &:hover,
+  &:focus-visible {
+    background-size: 100% 1px;
+  }
+}
+
+/* Pola wyboru w formularzu */
+@utility chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding: 0.5rem 0.875rem;
+  border-radius: 2px;
+  border: 1px solid var(--color-forest-800);
+  color: var(--color-stone-300);
+  font-size: 0.875rem;
+  cursor: pointer;
+  &:has(input:checked) {
+    border-color: var(--color-olive-400);
+    color: var(--color-bone-100);
+    background: color-mix(in srgb, var(--color-olive-400) 18%, transparent);
+  }
+  &:has(input:focus-visible) {
+    outline: 2px solid var(--color-ember-500);
+    outline-offset: 2px;
+  }
+}
+
+/* Treść aktu z fokusem klawiatury zawsze widoczna (nadpisuje style inline GSAP) */
+.act-content:focus-within [data-reveal] {
+  opacity: 1 !important;
+  transform: none !important;
+}
+
+/* Zachęta do przewijania */
+.scroll-cue {
+  width: 1px;
+  height: 3rem;
+  background: linear-gradient(to bottom, transparent, var(--color-stone-300));
+  transform-origin: top;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .scroll-cue {
+    animation: scroll-cue 2.4s var(--ease-ui) infinite;
+  }
+}
+@keyframes scroll-cue {
+  0% {
+    transform: scaleY(0);
+    opacity: 1;
+  }
+  60% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+  100% {
+    transform: scaleY(1);
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

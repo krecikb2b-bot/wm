@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-02T08:23:56.962Z",
+  "acts": [
+    {
+      "id": "test-a",
+      "frameCount": 90,
+      "fallbackColor": "#0B110D",
+      "isAI": false,
+      "variants": {
+        "desktop": {
+          "frameCount": 90,
+          "urlPattern": "/seq/test-a/desktop/test-a_{0000}.webp",
+          "width": 1600,
+          "height": 900,
+          "poster": "/seq/test-a/desktop/poster.webp",
+          "bytesTotal": 2339938,
+          "focal": {
+            "x": 0.5,
+            "y": 0.5
+          }
+        },
+        "mobile": {
+          "frameCount": 90,
+          "urlPattern": "/seq/test-a/mobile/test-a_{0000}.webp",
+          "width": 720,
+          "height": 1280,
+          "poster": "/seq/test-a/mobile/poster.webp",
+          "bytesTotal": 1898240,
+          "focal": {
+            "x": 0.5,
+            "y": 0.45
+          }
+        }
+      }
+    },
+    {
+      "id": "test-b",
+      "frameCount": 90,
+      "fallbackColor": "#121A15",
+      "isAI": false,
+      "variants": {
+        "desktop": {
+          "frameCount": 90,
+          "urlPattern": "/seq/test-b/desktop/test-b_{0000}.webp",
+          "width": 1600,
+          "height": 900,
+          "poster": "/seq/test-b/desktop/poster.webp",
+          "bytesTotal": 2409370,
+          "focal": {
+            "x": 0.68,
+            "y": 0.4
+          }
+        },
+        "mobile": {
+          "frameCount": 90,
+          "urlPattern": "/seq/test-b/mobile/test-b_{0000}.webp",
+          "width": 720,
+          "height": 1280,
+          "poster": "/seq/test-b/mobile/poster.webp",
+          "bytesTotal": 1920614,
+          "focal": {
+            "x": 0.6,
+            "y": 0.4
+          }
+        }
+      }
+    }
+  ]
+}

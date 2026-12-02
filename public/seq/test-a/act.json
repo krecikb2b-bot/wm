@@ -1,0 +1,15 @@
+{
+  "fallbackColor": "#0B110D",
+  "isAI": false,
+  "focal": {
+    "desktop": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "mobile": {
+      "x": 0.5,
+      "y": 0.45
+    }
+  },
+  "note": "Synthetic test sequence (scripts/gen-testseq.mjs). Not a production asset."
+}

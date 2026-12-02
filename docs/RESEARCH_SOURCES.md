@@ -1,0 +1,104 @@
+# RESEARCH_SOURCES
+
+Źródła zebrane przez agentów researchu (2026-12-01), pogrupowane według dokumentu. Szczegóły i kontekst każdego źródła są w odpowiednim pliku DEEP_RESEARCH_*.md.
+
+
+## DEEP_RESEARCH_VISUAL.md
+
+- https://architizer.com/projects/jaworznickie-planty-with-water-playground
+- https://awwwards.com/igloo-inc-case-study.html
+- https://awwwards.com/sites/the-national-forest
+- https://awwwards.com/sites/treebytree
+- https://commarts.com/webpicks/ark-shelter
+- https://css-tricks.com/?p=308477
+- https://docubase.mit.edu/project/hollow
+- https://gsap.com/docs/v3/HelperFunctions/helpers/imageSequenceScrub
+- https://hellomonday.com/work/hollow
+- https://immersive-g.com/projects/rain-forest-food
+- https://opendoclab.mit.edu/?p=4957
+- https://rainforest.imm-g-prod.com/#!/slide-rain
+- https://sla.dk
+- https://snohetta.com
+- https://tympanus.net/codrops/2025/10/16/creating-smooth-scroll-synchronized-animation-for-optikka-from-html5-video-to-frame-sequences/
+- https://tympanus.net/codrops/2025/12/04/crafting-nature-beyond-technology-a-project-from-roots-to-leaves/
+- https://tympanus.net/codrops/?p=117096
+- https://webflow.com/made-in-webflow/website/ironcladearthworks
+- https://www.archdaily.com/office/rs-robert-skitek
+- https://www.architekturaibiznes.pl/en/architecture/category/landscape-parks/studios/rs_robert_skitek
+- https://www.awwwards.com/annual-awards-2024/site-of-the-year
+- https://www.awwwards.com/balancing-scale-and-humanity-behind-the-scenes-of-optikkas-website.html
+- https://www.awwwards.com/sites/a-light-in-the-woods
+- https://www.awwwards.com/sites/ark-shelter
+- https://www.bartlett.com
+- https://www.designrush.com/best-designs/websites/nature-beyond-technology-website-design
+- https://www.gsap.com/showcase/
+- https://www.ironcladearthworks.com
+- https://www.west8.com
+
+## DEEP_RESEARCH_TECH.md
+
+- https://astro.build/blog/astro-6
+- https://bugs.webkit.org/show_bug.cgi?id=195325
+- https://caniuse.com/createimagebitmap
+- https://caniuse.com/offscreencanvas
+- https://caniuse.com/webcodecs
+- https://css-tricks.com/?p=308477
+- https://devblogs.microsoft.com/typescript/announcing-typescript-6-0/
+- https://devblogs.microsoft.com/typescript/announcing-typescript-7-0/
+- https://developer.mozilla.org/docs/Web/API/ImageBitmap/close
+- https://developer.mozilla.org/en-US/docs/Web/API/Navigator/deviceMemory
+- https://gsap.com/blog/3-15/
+- https://gsap.com/community/forums/topic/25188-airpods-image-sequence-animation-using-scrolltrigger/
+- https://gsap.com/docs/v3/Plugins/ScrollTrigger/
+- https://gsap.com/docs/v3/Plugins/ScrollTrigger/static.normalizeScroll(
+- https://gsap.com/docs/v3/React/tools/useGSAP
+- https://nextjs.org/blog
+- https://nextjs.org/docs/app/guides/static-exports
+- https://raw.githubusercontent.com/darkroomengineering/lenis/main/README.md
+- https://react.dev/blog/2026/09/09/react-19-3
+- https://tailwindcss.com/blog/tailwindcss-v4-3
+- https://theregister.com/2026/03/16/vite_8_rolldown
+- https://vite.dev/blog/announcing-vite8
+- https://web.dev/articles/lcp
+- https://web.dev/articles/optimize-lcp
+- https://web.dev/blog/viewport-units
+- https://webflow.com/blog/gsap-becomes-free
+- https://www.gsap.com/pricing/
+- https://www.hontran.dev/blog/scroll-scrubbed-video-stutters-fix
+- https://www.pqina.nl/blog/total-canvas-memory-use-exceeds-the-maximum-limit/
+
+## DEEP_RESEARCH_AI_TOOLS.md
+
+- https://bfl.ai/blog/flux-2
+- https://blog.google/innovation-and-ai/technology/ai/nano-banana-2/
+- https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/
+- https://dev.to/genra_ai/google-io-2026-recap-no-veo-4-but-gemini-omni-and-spark-just-made-the-agent-layer-official-7jg
+- https://docs.cloud.google.com/vertex-ai/generative-ai/docs/models/veo/3-1-generate
+- https://docs.midjourney.com/docs/models
+- https://higgsfield.ai/blog/cinema-studio-4-0
+- https://kling.ai/blog/kling-4-vs-3
+- https://lumalabs.ai/news/introducing-ray-3-2
+- https://magica.com/news/kuaishou-kling-4-global-launch-professional-video
+- https://magichour.ai/blog/topaz-video-ai-pricing
+- https://minimax.io/blog/minimax-h3
+- https://oakgen.ai/blog/veo-4-first-look-whats-new
+- https://oracore.dev/en/news/midjourney-v8-2k-video-10-dollar-month-en
+- https://petapixel.com/2026/03/24/openai-kills-sora-and-loses-disneys-1b-investment/
+- https://runway.com/changelog
+- https://runway.com/news/introducing-aleph-2-and-edit-studio
+- https://runwayml.com/pricing
+- https://runwayml.com/research/introducing-runway-gen-4.5
+- https://seed.bytedance.com/en/blog/one-take-creation-flexible-referencing-introducing-seedance-2-5
+- https://techcrunch.com/2026/02/26/google-launches-nano-banana-2-model-with-faster-image-generation/
+- https://thenextweb.com/news/bytedance-seedance-2-5-ai-video-4k-30-seconds
+- https://venturebeat.com/technology/black-forest-labs-opens-flux-3-image-klein-weights-with-free-commercial-use-limited-to-smaller-businesses
+- https://wan27.org/blog/wan-3-open-source
+- https://www.addleshawgoddard.com/en/insights/insights-briefings/2026/technology/eu-ai-act-code-practice-marking-labelling-ai-generated-content/
+- https://www.bloomberg.com/news/articles/2026-03-24/openai-plans-to-discontinue-support-for-sora-ai-video-generator
+- https://www.cbsnews.com/news/sora-ai-openai-discontinues
+- https://www.eesel.ai/en/blog/kling-ai-pricing
+- https://www.eesel.ai/en/blog/runway-ai-pricing
+- https://www.eweek.com/news/minimax-h3-2k-ai-video-open-weights/
+- https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force
+- https://www.morganlewis.com/blogs/sourcingatmorganlewis/2026/08/eu-ai-acts-transparency-rules-what-went-into-effect-on-2-august
+- https://www.neowin.net/amp/openai-to-shut-down-sora-app-and-apis-as-it-shifts-focus-to-coding-ai/

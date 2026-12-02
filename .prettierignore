@@ -1,0 +1,9 @@
+.next
+out
+node_modules
+_archiwum
+public/seq
+docs
+.claude
+package-lock.json
+*.md

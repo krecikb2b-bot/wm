@@ -1,0 +1,9 @@
+{
+  "fallbackColor": "#3A3024",
+  "isAI": true,
+  "focal": {
+    "desktop": { "x": 0.60, "y": 0.50 },
+    "mobile": { "x": 0.50, "y": 0.40 }
+  },
+  "note": "DRAFT E5.1 (AGENT 02). Set isAI=false only if whole act incl. seams is REAL. N=60. Poster = K1."
+}

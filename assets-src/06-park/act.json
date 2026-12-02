@@ -1,0 +1,9 @@
+{
+  "fallbackColor": "#2E3A22",
+  "isAI": true,
+  "focal": {
+    "desktop": { "x": 0.50, "y": 0.50 },
+    "mobile": { "x": 0.50, "y": 0.45 }
+  },
+  "note": "DRAFT E5.1 (AGENT 02). REAL drone preferred -> isAI=false (seam S56 shot REAL too). AI fallback -> isAI=true. N=75. Poster = K3."
+}

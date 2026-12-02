@@ -1,0 +1,11 @@
+# date_utc: 2026-12-02T01:34:32Z
+# tool: diffusers WanImageToVideoPipeline (Colab)
+# model: Wan-AI/Wan2.2-TI2V-5B-Diffusers
+# params: {"width": 1280, "height": 704, "num_frames": 33, "fps": 24, "steps": 20, "guidance_scale": 5.0, "seed": 24601, "dtype": "float16 (transformer), float32 (VAE)", "first_frame": "01-forest_K0_169_v001_sNA_upload.png", "last_frame": null}
+# refs: 01-forest_K0_169_v001_sNA_upload.png
+
+PROMPT:
+Ground mist drifts slowly to the right; sunbeams stay stable and keep their direction; tree trunks stay rigid and keep their shape; leaves are almost still. Slow, perfectly steady dolly-in deeper into the forest at 1.6 m height, constant speed, 35 mm, no tilt. Pre-dawn, sun 0-3 degrees above the horizon behind the forest on the left; cool blue-green ambient (~4500K), cyan shadows, low contrast, thick ground mist; the only warm accent is a sunbeam (~3200K). The scene stays consistent with the first frame: same trees, same light direction, same mist density. Photorealistic cinematic live-action footage, natural fine film grain, no text, no logos.
+
+NEGATIVE:
+text, letters, numbers, captions, watermark, logo, brand name, decals, stickers, signage, license plates, recognizable face, visible face, portrait, eye contact with camera, extra fingers, deformed hands, fused gloves, missing protective equipment, people near operating machinery, cartoon, illustration, 3D render look, CGI, plastic textures, oversaturated colors, HDR halos, lens flare streaks, fisheye distortion, dutch angle, snow, autumn foliage, palm trees, mountains, tropical plants, American-style trucks, power lines across the frame, orange-and-white chainsaw, yellow-and-black machine livery, camera shake, handheld wobble, zoom, cuts, sudden speed changes, whip pan, morphing objects, warping trees, flickering light, pulsing fog density, shimmering leaves, objects appearing or disappearing, changing number of fingers, changing machine parts, reversing motion, time-lapse artifacts, pulsing mist, moving sunbeams, people, worker, animals, forest path, hunting stand, fireflies, still picture, frozen frame
