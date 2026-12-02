@@ -148,5 +148,5 @@ Pliki: `assets-src/_tools/build_act01_notebook.py` (flagi `--kaggle`, `--keyfram
 **Wynik v10:** dyfuzja 4,6 min + dekodowanie VAE ~6,5 min (z offloadem), cały kernel ~18 min. Ruch: spokojny najazd kamery w prawo/w głąb, bez skoków (różnica między kolejnymi klatkami śr. 0,79, max 1,19 /255; pierwsza↔ostatnia 12,2), światło i mgła stabilne, brak artefaktów widocznych na arkuszu. Pliki: `assets-src/01-forest/masters/raw/01-forest_V1_169_v001_s24601.mp4`, `preview/…_contact.jpg`, `…_pingpong.mp4`, `…_first_last.jpg`.
 **Wnioski:** darmowa ścieżka Wan 2.2 5B na Kaggle **działa** i daje jakość nadającą się na tło aktu leśnego. Budżet: ~20 min GPU na 1,4 s 16:9 → przy 6 h/tydz. realnie kilka klipów tygodniowo; 9:16 i dłuższe ujęcia (97 kl.) jeszcze nie testowane. Zasada na przyszłość: przed każdym pushem kontrola, że żaden poprzedni przebieg nie działa (`kernels status`), a kernel ma twardy limit czasu.
 
-## 2026-12-02 · AGENT 01 · D-024: ankieta wskazuje markę REDMAR
+## 2026-12-02 · AGENT 01 · D-030: ankieta wskazuje markę REDMAR
 Ankieta (`docs/ANKIETA_WYNIKI.md`) wskazuje REDMAR Marcin Myśliwiec, a dokumenty i strona używają „Wojtek Myśliwiec”. Kodu i treści strony jeszcze nie zmieniono: czekają na potwierdzenie. Odpowiedzi o OC celowo nie zapisano.
